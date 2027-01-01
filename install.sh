@@ -86,8 +86,7 @@ if [ ! -d "$DOTFILES_DIR/.git" ]; then
     git clone -q https://github.com/dattu095/dotfiles.git "$DOTFILES_DIR"
 fi
 
-cd "$DOTFILES_DIR"
-stow profile nvim tmux
+stow -d "$DOTFILES_DIR" profile nvim tmux
 
 
 # Install TPM

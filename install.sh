@@ -87,7 +87,7 @@ if [ ! -d "$DOTFILES_DIR/.git" ]; then
 fi
 
 cd "$DOTFILES_DIR"
-stow *
+stow profile nvim tmux
 
 
 # Install TPM

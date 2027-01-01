@@ -98,10 +98,5 @@ if [ ! -d "$TPM_DIR/.git" ]; then
     git clone -q https://github.com/tmux-plugins/tpm "$TPM_DIR"
 fi
 
-
-# Done
-echo
-echo "========================================"
-echo "  Development environment setup complete"
-echo "========================================"
+source ~/.profile
 

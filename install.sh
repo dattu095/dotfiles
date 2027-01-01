@@ -1,4 +1,3 @@
-
 #!/usr/bin/env bash
 
 set -euo pipefail
@@ -97,6 +96,4 @@ TPM_DIR="$HOME/.config/tmux/plugins/tpm"
 if [ ! -d "$TPM_DIR/.git" ]; then
     git clone -q https://github.com/tmux-plugins/tpm "$TPM_DIR"
 fi
-
-source ~/.profile
 

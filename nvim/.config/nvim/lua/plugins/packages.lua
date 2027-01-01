@@ -14,5 +14,6 @@ vim.pack.add({
   { src = "https://github.com/nvim-lualine/lualine.nvim" },
   { src = "https://github.com/akinsho/bufferline.nvim.git" },
   { src = "https://github.com/folke/noice.nvim.git" },
-  { src = "https://github.com/rcarriga/nvim-notify.git" }
+  { src = "https://github.com/rcarriga/nvim-notify.git" },
+  { src = "https://github.com/christoomey/vim-tmux-navigator.git" }
 })

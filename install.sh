@@ -5,8 +5,8 @@ set -euo pipefail
 
 # System update
 echo "==> Updating system..."
-sudo apt update -qq
-sudo apt upgrade -y -qq
+sudo apt update 
+sudo apt upgrade -y 
 
 
 # Shell profile configuration
@@ -45,7 +45,7 @@ rm -rf \
 # Install essential packages
 echo "==> Installing essential packages..."
 
-sudo apt install -y -qq \
+sudo apt install -y \
     stow \
     git \
     curl \
@@ -62,7 +62,7 @@ sudo apt install -y -qq \
 # Install Oh My Posh
 echo "==> Installing Oh My Posh..."
 
-curl -fsSL https://ohmyposh.dev/install.sh | bash -s -- -q
+curl -fsSL https://ohmyposh.dev/install.sh | bash -s 
 
 
 # Install Neovim

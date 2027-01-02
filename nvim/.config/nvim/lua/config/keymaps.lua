@@ -19,3 +19,7 @@ map("n", "<leader>bx", "<cmd>bdelete<CR>", { desc = "Close buffer" })
 map("v", "<", "<gv", { desc = "Indent left and reselect" })
 map("v", ">", ">gv", { desc = "Indent right and reselect" })
 
+-- File
+map("n", "<leader>w", "<cmd>w<CR>", { desc = "Write file" })
+map("n", "<leader>q", "<cmd>q<CR>", { desc = "Quit Nvim" })
+
